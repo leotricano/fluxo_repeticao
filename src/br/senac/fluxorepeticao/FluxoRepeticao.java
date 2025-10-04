@@ -16,7 +16,8 @@ public class FluxoRepeticao {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        CinquentaValores();
+        //CinquentaValores();
+        DescontoDeAcordoComValor();
     }
     static void CinquentaValores(){
         Scanner scan = new Scanner(System.in);
@@ -39,6 +40,40 @@ public class FluxoRepeticao {
         }
         System.out.printf("Soma dos numeros positivos: %.2f\n", somaPositivo);
         System.out.printf("Quantidade de numeros negativos inseridos: %.2f\n", quantidadeNegativo);
+    }
+    
+    static void DescontoDeAcordoComValor(){
+        Scanner scan = new Scanner(System.in);
+        double valor, desconto, valorPagar, lojaArrecada = 0d;
+        String nome;
+        for(int i = 0; i <= 10; i++){
+        System.out.println("Digite seu nome");
+        nome = scan.nextLine();
+        
+        System.out.println("Digite o valor da compra: ");
+        valor = scan.nextDouble();
+        scan.nextLine();
+        
+        if(valor >= 250){
+            System.out.println("Olá, " + nome);
+            System.out.println("Seu desconto é de 20%");
+            desconto = valor * 0.20d;
+            valorPagar = valor - desconto;
+            System.out.printf("Desconto de %.2f \n", desconto);
+            System.out.printf("Valor a pagar é de %.2f \n", valorPagar);
+            lojaArrecada = lojaArrecada + valorPagar;
+        }else{
+            System.out.println("Olá, " + nome);
+            System.out.println("Seu desconto é de 15%");
+            desconto = valor * 0.15d;
+            valorPagar = valor - desconto;
+            System.out.printf("Desconto de %.2f: \n", desconto);
+            System.out.printf("Valor a pagar é de %.2f: \n", valorPagar);
+            lojaArrecada = lojaArrecada + valorPagar;
+        }
+            
+        }
+        System.out.printf("A loja arrecadou %.2f \n: ", lojaArrecada);
     }
     
 }
