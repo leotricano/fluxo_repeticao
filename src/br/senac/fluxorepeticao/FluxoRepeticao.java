@@ -17,13 +17,14 @@ public class FluxoRepeticao {
      */
     public static void main(String[] args) {
         //CinquentaValores();
-        DescontoDeAcordoComValor();
+        //DescontoDeAcordoComValor();
+        NumerosPares();
     }
     static void CinquentaValores(){
         Scanner scan = new Scanner(System.in);
         double somaPositivo = 0d;
         double quantidadeNegativo = 0d;
-        double numero = 0d;  
+        double numero = 0d;
         
         for (int i=0; i <=50; i++){
             System.out.println("Digite um numero: ");
@@ -76,4 +77,24 @@ public class FluxoRepeticao {
         System.out.printf("A loja arrecadou %.2f \n: ", lojaArrecada);
     }
     
+    /*Elabore um programa que imprima todos os números pares 
+compreendidos entre 85 e 907. O algoritmo deve também calcular e mostrar a 
+soma desses valores */
+    
+    static void NumerosPares(){
+        int somaPar, par = 0;
+        
+        for(int i = 85; i<=907; i++){
+            if(i % 2 == 0){
+            par = i;
+            System.out.println("Numero par" + par);
+            }else{
+               
+            }
+            
+        }
+        somaPar = par + par;
+        System.out.println("Soma dos pares é " + somaPar);
+            
+    }
 }
